@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "client/**", "use": "@vercel/static-build", "config": { "distDir": "dist" } }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "http://localhost:4000/api/$1" },
+    { "src": "/(.*)", "dest": "/client/$1" }
+  ]
+}

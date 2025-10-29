@@ -1,0 +1,21 @@
+{
+  "name": "mood-music",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Full-stack repository: React client, Express server, ML folder",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "npm --workspace client run dev",
+    "dev:server": "npm --workspace server run dev",
+    "start:client": "npm --workspace client start",
+    "start:server": "npm --workspace server start",
+    "build:client": "npm --workspace client run build",
+    "build:server": "npm --workspace server run build || echo 'no build step for server'",
+    "dev": "echo 'Run client and server in separate terminals: npm run dev:client & npm run dev:server'",
+    "postinstall": "echo 'Install deps per workspace: npm i -w client && npm i -w server'"
+  },
+  "license": "MIT"
+}
