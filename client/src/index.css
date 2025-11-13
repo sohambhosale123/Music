@@ -5,3 +5,9 @@
 :root {
   --brand: #6d28d9;
 }
+
+html, body, #root {
+  height: 100%;
+}
+
+/* prefer new main.css; this file kept for compatibility */

@@ -1,19 +1,46 @@
 import React from 'react'
+import { Link, Route, Routes } from 'react-router-dom'
+import Home from '@/pages/Home.jsx'
+import Browse from '@/pages/Browse.jsx'
+import PlayerPage from '@/pages/PlayerPage.jsx'
+import MoodInputPage from '@/pages/MoodInputPage.jsx'
+import ActivitySelect from '@/pages/ActivitySelect.jsx'
+import Auth from '@/pages/Auth.jsx'
+import PlaylistPage from '@/pages/PlaylistPage.jsx'
+import AdminDashboard from '@/pages/AdminDashboard.jsx'
+import RecommendResult from '@/pages/RecommendResult.jsx'
+import Settings from '@/pages/Settings.jsx'
 
 export default function App() {
   return (
-    <div className="min-h-screen grid place-items-center p-6">
-      <div className="max-w-xl w-full bg-white shadow border rounded-2xl p-6">
-        <h1 className="text-2xl font-bold mb-2">Mood Music</h1>
-        <p className="text-gray-600 mb-4">
-          React + Vite + Tailwind starter. API proxy at <code>/api</code> to server on port 4000.
-        </p>
-        <div className="flex gap-2">
-          <a className="px-4 py-2 rounded bg-black text-white" href="https://vitejs.dev/" target="_blank" rel="noreferrer">Vite</a>
-          <a className="px-4 py-2 rounded bg-purple-700 text-white" href="https://tailwindcss.com/" target="_blank" rel="noreferrer">Tailwind</a>
-          <a className="px-4 py-2 rounded bg-slate-800 text-white" href="https://react.dev/" target="_blank" rel="noreferrer">React</a>
+    <div className="min-h-screen flex flex-col">
+      <header className="sticky top-0 z-10 bg-white/70 backdrop-blur border-b">
+        <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+          <Link to="/" className="font-bold">Mood Music</Link>
+          <nav className="flex gap-4 text-sm">
+            <Link to="/browse">Browse</Link>
+            <Link to="/mood">Mood</Link>
+            <Link to="/player">Player</Link>
+            <Link to="/admin">Admin</Link>
+            <Link to="/settings">Settings</Link>
+          </nav>
         </div>
-      </div>
+      </header>
+      <main className="flex-1">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/browse" element={<Browse />} />
+          <Route path="/player" element={<PlayerPage />} />
+          <Route path="/mood" element={<MoodInputPage />} />
+          <Route path="/activity" element={<ActivitySelect />} />
+          <Route path="/auth" element={<Auth />} />
+          <Route path="/playlist/:id" element={<PlaylistPage />} />
+          <Route path="/admin" element={<AdminDashboard />} />
+          <Route path="/settings" element={<Settings />} />
+          <Route path="/recommend" element={<RecommendResult />} />
+        </Routes>
+      </main>
+      <footer className="border-t py-6 text-center text-sm text-gray-500">© 2025 Mood Music</footer>
     </div>
   )
 }

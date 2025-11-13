@@ -1,5 +1,5 @@
-/** @type {import('tailwindcss').Config} */
-export default {
+// migrated to CJS at tailwind.config.cjs
+module.exports = {
   content: [
     './index.html',
     './src/**/*.{js,jsx}'

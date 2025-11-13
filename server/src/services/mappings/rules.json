@@ -1,0 +1,12 @@
+{
+  "happy:travel": { "pop": 1.0, "indie": 0.8, "upbeat": 0.9 },
+  "calm:study": { "lofi": 1.0, "ambient": 0.9, "instrumental": 0.8 },
+  "focus:study": { "lofi": 1.0, "instrumental": 0.9 },
+  "angry:workout": { "rock": 1.0, "metal": 0.8, "electronic": 0.6 },
+  "sad:relax": { "acoustic": 0.9, "chill": 0.8 },
+  "neutral:commute": { "pop": 0.8, "indie": 0.6 }
+}
+
+
+
+

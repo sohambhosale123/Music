@@ -1,0 +1,9 @@
+{
+  "model_name": "bhadresh-savani/distilbert-base-uncased-emotion",
+  "device": "cpu",
+  "top_k": 3
+}
+
+
+
+

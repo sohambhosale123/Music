@@ -1,0 +1,12 @@
+{
+  "happy": { "upbeat": 1.0, "pop": 0.8, "dance": 0.6 },
+  "sad": { "acoustic": 0.8, "calm": 0.7, "indie": 0.5 },
+  "angry": { "rock": 0.9, "metal": 0.7 },
+  "calm": { "chill": 0.9, "ambient": 0.8, "lofi": 0.7 },
+  "focus": { "instrumental": 1.0, "lofi": 0.9 },
+  "neutral": { "indie": 0.5, "pop": 0.5 }
+}
+
+
+
+
